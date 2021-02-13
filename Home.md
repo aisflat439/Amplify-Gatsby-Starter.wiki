@@ -10,5 +10,9 @@ git clone git@github.com:aisflat439/Amplify-Gatsby-Starter.git my-awesome-new-pr
 This gets us set up, but we still have more to do. We actually need to add everything for Amplify next. I did that with
 
 ```sh
+amplify init
+```
+then
+```sh
 amplify add auth
 ```
