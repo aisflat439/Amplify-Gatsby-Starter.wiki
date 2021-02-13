@@ -7,4 +7,8 @@ I cloned the repo, to a new file with a command like
 git clone git@github.com:aisflat439/Amplify-Gatsby-Starter.git my-awesome-new-project
 ```
 
-This gets us set up, but we still have more to do. We actually need to add everything for Amplify next.
+This gets us set up, but we still have more to do. We actually need to add everything for Amplify next. I did that with
+
+```sh
+amplify add auth
+```
