@@ -16,3 +16,10 @@ then
 ```sh
 amplify add auth
 ```
+
+and finally run
+```sh
+amplify push
+```
+
+This sets up your project, adds auth, and gets everything running so you can move forward with the starter. 
