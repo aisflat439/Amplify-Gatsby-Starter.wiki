@@ -12,7 +12,13 @@ I had a a little dropdown that said "Learn how to get the most out of Amplify Co
 
 ## Gotchas (for adding a Domain)
 
-If there's a gotcha it's the CNAME record. In amazon they show your ownership validation record as something like `_c3e2d7eaf1e656b73f46cd6980fdc0e.example.com` and the record you should enter into Google Domains custom resource record under the Name field is `_c3e2d7eaf1e656b73f46cd6980fdc0e`, so you should drop the domain at the end. NBD, but a def gotcha.
+There are two gotchas around the CNAME record. 
+- In amazon they show your ownership validation record as something like `_c3e2d7eaf1e656b73f46cd6980fdc0e.example.com` and the record you should enter into Google Domains custom resource record under the Name field is `_c3e2d7eaf1e656b73f46cd6980fdc0e`, so you should drop the domain at the end. NBD, but a def gotcha.
+- The other is the DNS Domain. In order to get your domain you need to check the "actions" dropdown and choose view DNS. You'll find somehting like     
+```
+www    CNAME    3sed48fdser3q6.cloudfront.net
+```
+That's what you want in the DNS record. It's not a very transparent process. Which is consistent with everything I've ever done relating to CNAME and DNS records.
 
 ## Notes
 
