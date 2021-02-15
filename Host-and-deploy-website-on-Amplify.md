@@ -8,4 +8,8 @@ I am pretty sure that you can end up in weird spots with the `src/aws-exports.js
 
 ## Add a domain (Google Domains)
 
-I had a a little dropdown that said "Learn how to get the most out of Amplify Console". I navigated to Domain Management from there, but it's the same menu as the one on the left that says `Domain management`. I pasted in the domain I had purchased from Google Domains and hit save. This triggered a domain verification step. Since I had purchased the domain from Google Domains I followed the article [found here](https://docs.aws.amazon.com/amplify/latest/userguide/to-add-a-custom-domain-managed-by-google-domains.html) and added the CNAME as directed.
+I had a a little dropdown that said "Learn how to get the most out of Amplify Console". I navigated to Domain Management from there, but it's the same menu as the one on the left that says `Domain management`. I pasted in the domain I had purchased from Google Domains and hit save. This triggered a domain verification step. Since I had purchased the domain from Google Domains I followed the article [found here](https://docs.aws.amazon.com/amplify/latest/userguide/to-add-a-custom-domain-managed-by-google-domains.html) and added the CNAME as directed. There was a step 6 section regarding ANAME/ALIAS records. I followed the steps and there was an error anyway. I'm not exactly sure if that's correct. 
+
+## Gotchas (for adding a Domain)
+
+If there's a gotcha it's the CNAME record. In amazon they show your ownership validation record as something like `_c3e2d7eaf1e656b73f46cd6980fdc0e.example.com` and the record you should enter into Google Domains custom resource record under the Name field is `_c3e2d7eaf1e656b73f46cd6980fdc0e`, so you should drop the domain at the end. NBD, but a def gotcha.
