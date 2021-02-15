@@ -16,4 +16,4 @@ If there's a gotcha it's the CNAME record. In amazon they show your ownership va
 
 ## Notes
 
-In my case I was registering a domain where nothing had ever been. But after just a few minutes, there was a 404 page there! It took __ until the static build of the site actually appeared.
+In my case I was registering a domain where nothing had ever been. But after just a few minutes, there was a 404 page there! It took about two hours until the static build of the site actually appeared.
