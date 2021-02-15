@@ -4,4 +4,18 @@ This command will walk you through through creating a GraphQl API. I still haven
 
 ## Wire up GraphQL and Gatsby
 
-This starter comes with `gatsby-source-graphql` so we're good there. But if you need to add your own, go ahead.
+This starter comes with `gatsby-source-graphql` so we're good there. We do need to wire it up though. That looks basically like this:
+```js
+    {
+      resolve: `gatsby-source-graphql`,
+      options: {
+        typeName: "YourTypeName",
+        fieldName: "yourField",
+        url: "aws-exports.js, the aws_appsync_graphqlEndpoint value",
+        headers: {
+          'x-api-key': "aws-exports.js, the aws_appsync_apiKey value"
+        }
+      }
+    },
+```
+This wires everything up so you can query from Gatsby. For anything that you want access to statically, this is where you want to go.
