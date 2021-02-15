@@ -13,3 +13,7 @@ I had a a little dropdown that said "Learn how to get the most out of Amplify Co
 ## Gotchas (for adding a Domain)
 
 If there's a gotcha it's the CNAME record. In amazon they show your ownership validation record as something like `_c3e2d7eaf1e656b73f46cd6980fdc0e.example.com` and the record you should enter into Google Domains custom resource record under the Name field is `_c3e2d7eaf1e656b73f46cd6980fdc0e`, so you should drop the domain at the end. NBD, but a def gotcha.
+
+## Notes
+
+In my case I was registering a domain where nothing had ever been. But after just a few minutes, there was a 404 page there! It took __ until the static build of the site actually appeared.
