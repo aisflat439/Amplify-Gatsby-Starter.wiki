@@ -43,3 +43,5 @@ const Workouts = () => {
     }
   `)
 ```
+
+For me, for prototyping, this is perfect, but I need to recall that this is leveraging DynamoDB, so since a query like this would return all the workouts, I want to be sure to scope this tighter in the future.
