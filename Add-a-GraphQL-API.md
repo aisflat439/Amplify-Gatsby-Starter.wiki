@@ -19,3 +19,7 @@ This starter comes with `gatsby-source-graphql` so we're good there. We do need 
     },
 ```
 This wires everything up so you can query from Gatsby. For anything that you want access to statically, this is where you want to go.
+
+## Add some data
+
+For my API I needed to add some data, this helps get going with the buildling out the UI anyway. So I started with three pieces of data. I ran `amplify console api` and then chose `graphql`. This opens up the AWS GraphQL explorer and lets you make some data from your data model. 
