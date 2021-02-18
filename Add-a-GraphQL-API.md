@@ -22,4 +22,24 @@ This wires everything up so you can query from Gatsby. For anything that you wan
 
 ## Add some data
 
-For my API I needed to add some data, this helps get going with the buildling out the UI anyway. So I started with three pieces of data. I ran `amplify console api` and then chose `graphql`. This opens up the AWS GraphQL explorer and lets you make some data from your data model. 
+For my API I needed to add some data, this helps get going with the buildling out the UI anyway. So I started with three pieces of data. I ran `amplify console api` and then chose `graphql`. This opens up the AWS GraphQL explorer and lets you make some data from your data model. You can do mutations here!
+
+## Consume some data
+
+You can consume the information in a relatively straightforward way. In my case I made a workout app so this would list the workouts
+```js
+const Workouts = () => {
+  const { workout } = useStaticQuery(graphql`
+    query {
+      workout {
+        listWorkouts {
+          items {
+            description
+            name
+            id
+          }
+        }
+      }
+    }
+  `)
+```
