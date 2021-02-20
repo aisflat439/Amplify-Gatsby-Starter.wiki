@@ -75,8 +75,7 @@ This sets us up for a score, that has an `ID!` and a score. We need to wire this
 ```graphql
 type Workout @model {
   ...
-  scores: [Score]
-  @connection(
+  scores: [Score] @connection(
     keyName: "workoutScores"
     fields: ["id"]
   )
