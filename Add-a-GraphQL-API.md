@@ -64,7 +64,29 @@ For me, for prototyping, this is perfect, but I need to recall that this is leve
 My first concern with adding a relationship to my `Workout` type was that I'd have to edit `gatsby-config` in some way to indicate that this content is somehow conceptually different. It's not! If you define a relationship in Amplify, Gatsby will just pick it up. Let's try. First we'll update our schema with a `Score` type.
 
 ```graphql
-type Score @model 
+type Score  @model 
+  id: ID!
+  score: String!
+}
+```
+
+This sets us up for a score, that has an `ID!` and a score. We need to wire this value to the Workout the Amplify way. First we'll update the `Workout` to have a connection. This wires them up by id and sets a `keyname` so they can be linked together. The scores are added as an array of `[Score]` attributes. It's not required so no bang (`!`) operator.
+
+```graphql
+type Workout @model {
+  ...
+  scores: [Score]
+  @connection(
+    keyName: "workoutScores"
+    fields: ["id"]
+  )
+}
+```
+
+Now we can update the score. First we add a key with the name `workoutScores`. that's the initial part of the connection. Up next, we tie a Score to a workout. A score can only have only have one `Workout` so when we wire that up it's `workout: Workout` rather than `scores: [Score]`. We declare the connection on the field `workout`. The next part is a little confusing for me so pay attention. The `@connection` field that we created on the `Workout` type we set to `id`. This is the workout ID. It's kinda like an argument we're passing to the `@connection`. Then, in the `@key` `fields` we're tying them togther. This is the field that the score will apply the `ID` from the workout to the `Score` type. You can see that actual connection as the `workoutId` attribute. Kinda convoluted but it makes sense. You have to be really explicit, tying together types. 
+
+```graphql
+type Score  @model 
             @key(
               name: "workoutScores",
               fields: ["workoutId", "score"]
