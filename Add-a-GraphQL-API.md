@@ -58,3 +58,21 @@ const Workouts = () => {
 ```
 
 For me, for prototyping, this is perfect, but I need to recall that this is leveraging DynamoDB, so since a query like this would return all the workouts, I want to be sure to scope this tighter in the future.
+
+## Expanding the Schema
+
+My first concern with adding a relationship to my `Workout` type was that I'd have to edit `gatsby-config` in some way to indicate that this content is somehow conceptually different. It's not! If you define a relationship in Amplify, Gatsby will just pick it up. Let's try. First we'll update our schema with a `Score` type.
+
+```graphql
+type Score @model 
+            @key(
+              name: "workoutScores",
+              fields: ["workoutId", "score"]
+            )
+          {
+  id: ID!
+  workoutId: ID!
+  score: String!
+  workout: Workout @connection(fields: [ "workoutId" ])
+}
+```
