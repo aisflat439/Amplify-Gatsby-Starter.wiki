@@ -1,1 +1,2 @@
-Not sure how Footers Appear so I'll try this out
+Helpful Links
+- [Awesome Amplify](https://github.com/dabit3/awesome-aws-amplify)
