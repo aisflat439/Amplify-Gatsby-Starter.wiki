@@ -24,7 +24,7 @@ This wires everything up so you can query from Gatsby. For anything that you wan
 
 In my case I wanted to make a Workout Schema. I knew for sure that I was looking for a Workout, with a description, name, and event. So my Schema looked like this.
 
-```js
+```graphql
 type Workout @model {
   id: ID!
   description: String!
