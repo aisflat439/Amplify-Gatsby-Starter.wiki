@@ -100,4 +100,6 @@ type Score  @model
 
 ## Visualizing our connections
 
-Set up Admin UI and take a look if you want to visualize it. The only way I know how to get there from the CLI is by running `amplify console`, then it will ask you if you want to go to the Admin UI Dashboard. 
+Set up Admin UI and take a look if you want to visualize it. The only way I know how to get there from the CLI is by running `amplify console`, then it will ask you if you want to go to the Admin UI Dashboard. Nonetheless, a view of what our schema might look like visualized is this:
+
+Huh... I can't load an image... 
