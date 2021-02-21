@@ -100,6 +100,6 @@ type Score  @model
 
 ## Visualizing our connections
 
-Set up [https://github.com/aisflat439/Amplify-Gatsby-Starter/wiki/Admin-UI](Admin UI) and take a look if you want to visualize it. The only way I know how to get there from the CLI is by running `amplify console`, then it will ask you if you want to go to the Admin UI Dashboard. Nonetheless, a view of what our schema might look like visualized is this:
+Set up [Admin UI](https://github.com/aisflat439/Amplify-Gatsby-Starter/wiki/Admin-UI) and take a look if you want to visualize it. The only way I know how to get there from the CLI is by running `amplify console`, then it will ask you if you want to go to the Admin UI Dashboard. Nonetheless, a view of what our schema might look like visualized is this:
 
 ![Visualization of data held in amplify graphql backend](https://pbs.twimg.com/media/EuyIo2xVIAAl962?format=png&name=large)
