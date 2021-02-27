@@ -1,1 +1,3 @@
-If you're following this project, use [this guide](https://www.fitzsimons.dev/thoughts/add-react-testing-library-to-a-gatsby-site) for setting up RTL with Gatsby. Let's discuss some inital setup for testing. I did it for a project on Feb 25, 2021 and it was up to date.
+This project uses [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/). The base implementation I set up has my opinions about how to do things. You're of course welcome to remove or change whatever you like! Nonetheless, here are my opinions and why I set things up the way I have!
+
+ - 
