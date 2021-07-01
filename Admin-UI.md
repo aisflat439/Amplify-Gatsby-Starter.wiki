@@ -9,3 +9,6 @@ But I think [this link here](https://docs.amplify.aws/console/adminui/start) wil
 ### NOTE
 
 It was important for me to keep everything in sync with `amplify pull --appId [someIDfromAWS] --envName dev` because I used the UI. You can find this on the home page of the projects "backend enviroment". If you turn on Amplify UI from the terminal, I think this is less vital. But make
+
+## Using the Admin
+![image](https://user-images.githubusercontent.com/3719502/124145635-336abb80-da4a-11eb-8715-73f7ac9333c8.png)
