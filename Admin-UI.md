@@ -1,5 +1,7 @@
 To set this up I just went into the Admin UI view for my project and selected this
 
+![admin-image](https://user-images.githubusercontent.com/3719502/124142387-695a7080-da47-11eb-8dc3-9abffc223c64.png)
+
 But I think [this link here](https://docs.amplify.aws/console/adminui/start) will get the job done for most folks.
 
 ### NOTE
