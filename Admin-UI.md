@@ -6,4 +6,4 @@ But I think [this link here](https://docs.amplify.aws/console/adminui/start) wil
 
 ### NOTE
 
-It was important for me to keep everything in sync with `amplify pull --appId [someIDfromAWS] --envName dev` because I used the UI. If you turn on Amplify UI from the terminal, I think this is less vital. But make
+It was important for me to keep everything in sync with `amplify pull --appId [someIDfromAWS] --envName dev` because I used the UI. You can find this on the home page of the projects "backend enviroment". If you turn on Amplify UI from the terminal, I think this is less vital. But make
